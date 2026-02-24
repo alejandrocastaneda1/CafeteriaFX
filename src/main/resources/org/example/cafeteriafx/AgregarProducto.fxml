@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="20" alignment="CENTER"
+      stylesheets="@style.css"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.cafeteriafx.controller.ProductoController">
+
+    <Label text="Agregar Producto ☕" styleClass="title"/>
+
+    <TextField fx:id="txtNombreProducto"
+               promptText="Nombre del Producto"/>
+
+    <TextField fx:id="txtPrecio"
+               promptText="Precio"/>
+
+    <ComboBox fx:id="comboTipoProducto"
+              promptText="Tipo de Producto"/>
+
+    <Button text="Agregar Producto"
+            styleClass="button-primary"
+            onAction="#agregarProducto"/>
+
+    <Button text="⬅ Volver"
+            styleClass="button-secondary"
+            onAction="#volver"/>
+
+</VBox>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="25" alignment="CENTER"
+      stylesheets="@style.css"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.cafeteriafx.controller.ClienteController">
+
+    <Label text="Bienvenido Cliente ☕" styleClass="title"/>
+
+    <Button text="🛒 Ordenar Pedido"
+            styleClass="button-primary"
+            onAction="#irCrearPedido"/>
+
+    <Button text="⬅ Volver"
+            styleClass="button-secondary"
+            onAction="#volver"/>
+
+</VBox>

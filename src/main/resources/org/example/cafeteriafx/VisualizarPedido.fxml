@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="20" alignment="CENTER"
+      stylesheets="@style.css"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.cafeteriafx.controller.VisualizarPedidoController">
+
+    <Label text="Lista de Pedidos ☕" styleClass="title"/>
+
+    <TableView fx:id="tablaPedidos" prefWidth="600" prefHeight="300">
+
+        <columns>
+            <TableColumn fx:id="colCliente" text="Cliente" prefWidth="200"/>
+            <TableColumn fx:id="colTipo" text="Tipo Cliente" prefWidth="200"/>
+            <TableColumn fx:id="colEstado" text="Estado" prefWidth="200"/>
+        </columns>
+
+    </TableView>
+
+    <Button text="🔄 Cambiar Estado"
+            styleClass="button-primary"
+            onAction="#cambiarEstado"/>
+
+    <Button text="⬅ Volver"
+            styleClass="button-secondary"
+            onAction="#volver"/>
+
+</VBox>

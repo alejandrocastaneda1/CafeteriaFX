@@ -1,0 +1,24 @@
+1) Abstracción
+   Ahora ignoramos lo que no es importante.
+
+   Por ejemplo:
+   Un cliente tiene muchas características en la vida real, pero el sistema solo necesita:
+
+   id, nombre, correo y teléfono
+
+2) Descomposición (Dividir el problema)
+    ¿Qué debe hacer el sistema de cafetería?
+
+   Lo dividimos en partes pequeñas:
+      Registrar cliente
+      Mostrar productos
+      Agregar productos al pedido
+      Calcular total
+      Generar factura
+      Gestionar empleados (si aplica)
+      Ya no es “hacer un sistema”, ahora son pequeñas tareas manejables.
+
+3) Reconocimiento de Patrones
+     Aún no hemos reutilizado nada para este trabajo.
+
+
